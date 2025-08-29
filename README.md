@@ -44,6 +44,6 @@ What it does:
 
 How to run:
 ```bash
-python3 file_read_write_basic.py
+python3 wk4-assignment.py
 # or on Windows if python is mapped to python:
-python file_read_write_basic.py
+python wk4-assignment.py
